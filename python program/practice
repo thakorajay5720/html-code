@@ -1,0 +1,44 @@
+#fullname = (input("enter the fullname :"))
+#print ("ypur fullname is :",fullname)
+
+#age = (input("enter the age :"))
+#print ("your age is :",age)
+
+#city = (input("enter the city :"))
+#state = (input("enter the state :"))
+
+#print ("your city is :",city)
+#print ("your state is :",state)
+
+#schoolname = (input("enter the schoolname :"))
+#student_class = (input("enter the  student_class"))
+
+#print ("your schoolname is :",schoolname)
+#print ("your studenr_class is :",student_class)
+
+#college_name = (input("enter the college_name :"))
+#course = (input("enter the course :"))
+#semester = (input("enter the semester :"))
+
+#print ("your college_name is :",college_name)
+#print ("your course is :",course)
+#print ("your semester is :",semester)
+
+#moblie_number = (input("enter the mobile_number :"))
+#email_address = (input("enter the email_address :"))
+
+#print ("your mobile_numbe is :",moblie-number)
+#print ("your emaile_address is :",email_address)
+
+#father_name = (input("enter the father_name :"))
+#mother_name = (input("enter the mother_name :"))
+
+#print ("your fathe_name is :",father_name)
+#print ("your mother_name is :",mother_name)
+
+favourite_programming_language = (input("enter the favourite_programming_language :"))
+favourite_editor = (input("enter the favourite_editor :"))
+
+print ("your favourite_programming_language is :",favourite_programming_language)
+print ("your favourite_editor is :",favourite_editor)
+
