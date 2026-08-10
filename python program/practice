@@ -36,9 +36,11 @@
 #print ("your fathe_name is :",father_name)
 #print ("your mother_name is :",mother_name)
 
-favourite_programming_language = (input("enter the favourite_programming_language :"))
-favourite_editor = (input("enter the favourite_editor :"))
+#favourite_programming_language = (input("enter the favourite_programming_language :"))
+#favourite_editor = (input("enter the favourite_editor :"))
 
-print ("your favourite_programming_language is :",favourite_programming_language)
-print ("your favourite_editor is :",favourite_editor)
+#print ("your favourite_programming_language is :",favourite_programming_language)
+#print ("your favourite_editor is :",favourite_editor)
+
+
 

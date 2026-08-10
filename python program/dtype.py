@@ -55,6 +55,70 @@
 #ab = sub.count("hindi")
 #print (ab)
 
-month = ('jan','fre','mar','apr','may')
-ab = month.index("apr")
-print (ab)
+#month = ('jan','fre','mar','apr','may')
+#ab = month.index("apr")
+#print (ab)
+
+#set
+
+#name = {'ajay','gopal','vishal','dharmik','meet','bharat'}
+#print (type(name))
+#print (name)
+
+#subject = {'gujarati','maths','english','hindi'}
+#subject.add("sanskrut")
+#print (subject)
+
+#city = {'viramgam','ahmedabad','gandhinagar','mahesana'}
+#city.copy()
+#print (city)
+
+#color = {'red','bule','black','pink'}
+#color.pop()
+#print (color)
+
+#mobilename = {'samsung','vivo','oppo','apple'}
+#mobilename.clear()
+#print (mobilename)
+
+#village = {'vadgas','vanod','vani','majethi'}
+#village.remove("vani")
+#print (village)
+
+#name = {'ajay','gopal','vishal','dharmik','meet','bharat'}
+#boyname = {'ajay','gopal','vishal','govind'}
+#ab = name.union(boyname)
+#print (ab)
+
+
+#name = {'ajay','gopal','vishal','dharmik','meet','bharat'}
+#boyname = {'ajay','gopal','vishal','govind'}
+#ab = name.intersection(boyname)
+#print (ab)
+
+#dict
+
+student = {
+    
+    'name' : 'ajay',
+    'id' : 101,
+    'email' : 'thakorajay5217@gmail.com',
+    
+}
+#print (type(student))
+#print (student.update({'name' : 'thakor'}))
+student.popitem()
+#print (student.keys())
+#print (student.values())
+print (student)
+
+#emp = {
+    
+#    'name' : 'ajay',
+#    'id' : 100,
+    
+#}
+#print (emp.copy())
+#print (emp)
+#print (emp.pop("name"))
+#print (emp)
